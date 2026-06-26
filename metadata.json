@@ -1,0 +1,6 @@
+{
+  "name": "Sarvinoz uchun",
+  "description": "Sarvinoz uchun kichkina va maxsus sayohat. Premium interaktiv sayohat va kichik syurpriz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
